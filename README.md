@@ -1,16 +1,48 @@
-## Hi there 👋
 
-<!--
-**Raccoonfish/Raccoonfish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Элина | Системный администратор → DevOps
 
-Here are some ideas to get you started:
+**Linux · Windows · Ansible · Docker · Nginx · Monitoring**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Развиваюсь в направлении **DevOps / Infrastructure Engineering**.
+
+Основные интересы: автоматизация инфраструктуры, контейнеризация, CI/CD и мониторинг.
+
+---
+
+## Проекты
+
+### [docker-build-deploy](https://github.com/Raccoonfish/docker-build-deploy)
+
+Ansible + Docker Compose стек: Python- и Java-приложения, VictoriaMetrics, Grafana и Node Exporter.
+
+- Автоматическое развёртывание инфраструктуры одной командой.
+- Контейнеризация приложений и настройка мониторинга.
+
+### [some_basic_skills](https://github.com/Raccoonfish/some_basic_skills)
+
+Коллекция скриптов для автоматизации административных задач.
+
+- Установка и настройка PostgreSQL.
+- Автоматизация резервного копирования.
+- Работа с конфигурациями.
+
+---
+
+## Технологический стек
+
+| Категория | Технологии |
+|:--|:--|
+| **OS** | Linux, Windows |
+| **Containers** | Docker, Docker Compose |
+| **Automation** | Ansible, Bash |
+| **Web** | Nginx |
+| **Monitoring** | VictoriaMetrics, Grafana |
+| **Databases** | PostgreSQL |
+| **Other** | Git, CI/CD |
+
+---
+
+## Контакты
+
+- **Telegram:** [@r0omie](https://t.me/r0omie)
+- **Email:** [elinaisemgulova@gmail.com](mailto:elinaisemgulova@gmail.com)
