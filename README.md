@@ -18,7 +18,7 @@ Ansible + Docker Compose стек: Python- и Java-приложения, Victori
 - Автоматическое развёртывание инфраструктуры одной командой.
 - Контейнеризация приложений и настройка мониторинга.
 
-### [some_basic_skills](https://github.com/Raccoonfish/some_basic_skills)
+### [some_basic_skills](https://github.com/Raccoonfish/linux-admin-scripts)
 
 Коллекция скриптов для автоматизации административных задач.
 
