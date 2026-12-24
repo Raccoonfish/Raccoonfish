@@ -21,7 +21,7 @@ Python-приложение с мониторингом и алертами в T
 - **Alertmanager**: уведомления в Telegram
 - **Grafana**: дашборды
 
-### [some_basic_skills](https://github.com/Raccoonfish/linux-admin-scripts)
+### [linux-admin-scripts](https://github.com/Raccoonfish/linux-admin-scripts)
 
 Коллекция скриптов для автоматизации административных задач.
 
