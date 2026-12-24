@@ -13,10 +13,13 @@
 
 ### [docker-build-deploy](https://github.com/Raccoonfish/docker-build-deploy)
 
-Ansible + Docker Compose стек: Python- и Java-приложения, VictoriaMetrics, Grafana и Node Exporter.
-
-- Автоматическое развёртывание инфраструктуры одной командой.
-- Контейнеризация приложений и настройка мониторинга.
+Python-приложение с мониторингом и алертами в Telegram.
+## Стек
+- **VictoriaMetrics**: сбор и хранение метрик
+- **Node Exporter**: метрики хоста
+- **vmalert**: проверка правил алертов
+- **Alertmanager**: уведомления в Telegram
+- **Grafana**: дашборды
 
 ### [some_basic_skills](https://github.com/Raccoonfish/linux-admin-scripts)
 
